@@ -15,7 +15,7 @@
 
 ## Installation
 
-Download the latest `.flatpak` bundle from the [Releases](https://github.com/N3koSempai/klia_transcription/releases) page and install it:
+Download the latest `.flatpak` bundle from the [Releases](https://github.com/N3koSempai/klia-transcribe/releases) page and install it:
 
 ```bash
 flatpak install ./klia-transcribe-<version>.flatpak
@@ -38,4 +38,4 @@ klia uses the PipeWire API to capture the system's audio output (what you hear),
 
 ## Community
 
-- Found a bug? Open an [issue](https://github.com/N3koSempai/klia_transcription/issues).
+- Found a bug? Open an [issue](https://github.com/N3koSempai/klia-transcribe/issues).
